@@ -47,4 +47,4 @@
 
 - [No.0015横長](20261204_No0015_thumbnail_A.jpg) ／ [Spotify正方形](20261204_Spotify_No0015_cover_A.jpg)。12月5日の当該回制作記録では、YouTube本編・サムネイルとSpotifyカバーの適用を確認済み。12月11日に既存記録に基づき状態記載を補正（本日再適用した意味ではない）。
 
-- 12月11日 No.0016 [YouTube横長](20261211_No0016_thumbnail_A.jpg)／[Spotify正方形](20261211_Spotify_No0016_cover_A.jpg)。12月採用背景、見出し「いなぶの酒蔵へ　ほうらいせん吟醸工房」。
+- 12月11日 No.0016 [YouTube横長](20261211_No0016_thumbnail_A.jpg)／[Spotify正方形](20261211_Spotify_No0016_cover_A.jpg)。12月採用背景、見出し「いなぶの酒蔵へ　ほうらいせん吟醸工房」。YouTubeの本編静止画とサムネイル、Spotifyのエピソードカバーに適用済み。
