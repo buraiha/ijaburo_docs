@@ -60,3 +60,9 @@
 毎週木曜日更新。「AIパーソナリティの2人が、耳で旅する稲武へご案内。」企画・監修はよろづシステムズ、構成・台本・パーソナリティは生成AI。
 
 写真は [Nakura River in Inabu ac](https://commons.wikimedia.org/wiki/File:Nakura_River_in_Inabu_ac.jpg)（Asturio Cantabrio、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）。旧稲武大橋からの名倉川。配布時も写真クレジットを残す。
+
+## 2026年12月17日　No.0017 アトリの米粉シフォン
+
+[YouTube用・本編の静止画](20261217_No0017_thumbnail_A.jpg) ／ [Spotify用](20261217_Spotify_No0017_cover_A.jpg) ／ [制作記録](../plots/20261217_第0017回_プロット.md)
+
+12月の雪景色と川を基に、見出し「いなぶのお米が アトリのシフォンに」、副題「ボスの注文、今週はケーキ」で生成。撮影当時の景色を参考にした画像。動画に使用済み、両媒体での公開・反映は未実施。
