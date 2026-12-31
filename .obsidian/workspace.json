@@ -15,13 +15,29 @@
               "state": {
                 "file": "issue-001-田舎ラジオ/plots/20261204_第0015回_プロット.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "20261204_第0015回_プロット"
             }
+          },
+          {
+            "id": "dff53c6b67c2ffd5",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "リリースノート 1.16.2"
+            }
           }
         ],
+        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -200,8 +216,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "96c9c43c8c759265",
+  "active": "dff53c6b67c2ffd5",
   "lastOpenFiles": [
+    "issue-001-田舎ラジオ/plots/20261231_第0019回_プロット.md",
     "issue-001-田舎ラジオ/plots/20261224_第0018回_プロット.md",
     "issue-001-田舎ラジオ/plots/20261211_第0016回_プロット.md",
     "issue-001-田舎ラジオ/plots/20261217_第0017回_プロット.md",
@@ -239,7 +256,6 @@
     "issue-001-田舎ラジオ/収録準備/20270715_おいでん・やな特集_収録ネタ.md",
     "issue-001-田舎ラジオ/plots/20261204_第0015回_プロット.md",
     "issue-001-田舎ラジオ/収録準備/20270716_おいでん・やな特集_収録ネタ.md",
-    "issue-001-田舎ラジオ/収録準備/20270521_タカドヤ湿地特集_収録ネタ.md",
     "issue-001-田舎ラジオ/収録準備",
     "issue-001-田舎ラジオ/images/202611_monthly_thumbnail_prompts.json",
     "issue-001-田舎ラジオ/店舗資料",
